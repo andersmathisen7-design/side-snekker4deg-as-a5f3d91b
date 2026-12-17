@@ -1,0 +1,14 @@
+# Snekker4deg AS
+
+- Bransje: Snekkerarbeid
+- Sted: Tistedal
+- E-post: post_oldnew@yahoo.no
+- Telefon: 980 03 474
+
+## Tjenester
+
+- Snekkerarbeid: Snekkerarbeid utført av snekker i Tistedal.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
